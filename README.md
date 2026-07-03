@@ -1,16 +1,13 @@
-## Hi there 👋
+# Halo! 👋 Saya zami05403-debug
 
-<!--
-**zami05403-debug/zami05403-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Debugger lain yang selalu siap menghadapi error. Tidak ada bug yang tidak bisa diperbaiki!
 
-Here are some ideas to get you started:
+## 🐞 Debug Life
+- Find the bug
+- Fix the bug
+- Repeat
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💪 Semangat
+Pantang menyerah walau error bertubi-tubi!
+
+*"A bug a day keeps the boredom away"* 🐛
